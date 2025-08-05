@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Choose Your Mood Kitty</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body class="task">
+  <div class="container">
+    <h2>😺 Task 2: Choose Your Mood Kitty</h2>
+    <p>Pick a Hello Kitty that matches your mood today!</p>
+    <div class="kitty-grid">
+      <img src="images/kitty_happy.png" alt="Happy & Excited" onclick="selectKitty('Happy & Excited', this)">
+      <img src="images/kitty_sleepy.png" alt="Sleepy & Cozy" onclick="selectKitty('Sleepy & Cozy', this)">
+      <img src="images/kitty_romantic.png" alt="Romantic & Loving" onclick="selectKitty('Romantic & Loving', this)">
+      <img src="images/kitty_playful.png" alt="Playful & Fun" onclick="selectKitty('Playful & Fun', this)">
+      <img src="images/kitty_dreamy.png" alt="Dreamy & Peaceful" onclick="selectKitty('Dreamy & Peaceful', this)">
+      <img src="images/kitty_stylish.png" alt="Stylish & Confident" onclick="selectKitty('Stylish & Confident', this)">
+    </div>
+    <button id="continueBtn" onclick="saveKittyAndContinue()" disabled>Continue</button>
+  </div>
+</body>
+</html>
